@@ -1,5 +1,7 @@
 # A sharp three-row interlacing window for ordered partitions by nonsingleton blocks
 
+**Companion link correction (v1.0.0, 2026-12-14).** The “Code and data availability” link in the archived PDF points to the large-blocks project. Use the [threshold-two source and verification files](https://github.com/AlexZander-666/ordered-partition-threshold-two/tree/0c6d55f28c4c97cf9f592aabac288054003ae309) for this paper. The PDF and release archives retain their original bytes.
+
 Bowen Zuo, East China University of Science and Technology.
 
 For every nonnegative rank, the original ordered set-partition polynomial
